@@ -1,5 +1,7 @@
 # RiskBoard — quantified risk + controls
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/riskboard/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/riskboard)
+
 <!-- at-a-glance -->
 > **Security posture quantified in money a board can act on.**  
 > **Result:** 11 tests — Monte-Carlo validated against the analytic expectation, monotonic control effect, framework-ID validation.  
