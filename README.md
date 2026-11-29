@@ -4,7 +4,8 @@
 
 <!-- at-a-glance -->
 > **Security posture quantified in money a board can act on.**  
-> **Result:** 11 tests — Monte-Carlo validated against the analytic expectation, monotonic control effect, framework-ID validation.  
+> **Result:** 53 tests (pytest, counting parametrised cases): Monte-Carlo validated against the analytic expectation, exact arithmetic on fixed estimates, every framework-ID boundary, and the documented board figures pinned.  
+> **Mutation score:** **92%**: the tests catch 318 of 346 deliberately injected bugs, up from 154 before targeted tests were added (mutmut 2.5.1, 28 Nov 2026).  
 > **Reproduce:** `pytest -q`  
 > ![CI](https://github.com/fhionnghaile/riskboard/actions/workflows/ci.yml/badge.svg) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Fhionnghaile/riskboard/badge)](https://scorecard.dev/viewer/?uri=github.com/Fhionnghaile/riskboard)
 >

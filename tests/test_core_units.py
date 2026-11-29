@@ -22,7 +22,9 @@ def test_triangular_sample_stays_in_range_and_degenerate_is_exact():
     t = T(10, 20, 50)
     xs = [t.sample(rng) for _ in range(2000)]
     assert min(xs) >= 10 and max(xs) <= 50
-    assert sum(xs) / len(xs) == pytest.approx(t.mean, rel=0.05)   # mode honoured, not swapped with high
+    assert sum(xs) / len(xs) == pytest.approx(t.mean, rel=0.05)
+    # mode honoured (not swapped with high): P(X < 20) = (20-10)^2 / ((50-10)(20-10)) = 0.25
+    assert sum(x < 20 for x in xs) / len(xs) == pytest.approx(0.25, abs=0.04)
     assert T(7, 7, 7).sample(rng) == 7
 
 
